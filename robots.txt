@@ -1,0 +1,13 @@
+User-agent: *
+Allow: /
+
+User-agent: Googlebot
+Allow: /
+
+User-agent: Google-Extended
+Allow: /
+
+User-agent: Gemini-Deep-Research
+Allow: /
+
+Sitemap: https://tekkyonsanmizunondeiidesuka-rgb.github.io/noisy-west-monsters/sitemap.xml

@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="NWM">
+  <rect x="2" y="2" width="60" height="60" rx="12" fill="#0c0a08" stroke="#d8b26e" stroke-width="2" />
+  <g fill="#EFE8D9" transform="translate(6.5 24.5) scale(.094) matrix(1 0 -.17 1 22 0)">
+    <path d="M0 130V13L13 0H39L111 78V0H151V117L138 130H114L40 51V130Z" />
+    <path d="M155 0H196L222 79L258 9H284L319 79L345 0H387L345 130H309L271 61L234 130H199Z" />
+    <path d="M390 130V13L403 0H430L465 48L501 0H532L545 13V130H506V57L468 107H462L429 58V130Z" />
+  </g>
+</svg>

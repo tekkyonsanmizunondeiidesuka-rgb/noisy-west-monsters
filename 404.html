@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>404 Page Not Found — Noisy West Monsters</title>
+  <meta name="theme-color" content="#0c0a08" />
+  <link rel="icon" href="/noisy-west-monsters/favicon.svg" type="image/svg+xml" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=IBM+Plex+Mono:wght@400;600&family=Noto+Sans+JP:wght@400;700&family=Shippori+Mincho:wght@700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="/noisy-west-monsters/css/style.css" />
+  <style>
+    .nf-shell {
+      min-height: 100dvh;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      padding: 40px 28px;
+      max-width: 780px;
+      margin: 0 auto;
+    }
+    .nf-logo img { height: 32px; display: block; }
+    .nf-main { padding: 48px 0; }
+    .nf-code {
+      font-family: var(--display);
+      font-weight: 400;
+      font-size: clamp(64px, 14vw, 112px);
+      line-height: 0.95;
+      letter-spacing: 0.04em;
+      color: var(--gold);
+      margin-bottom: 14px;
+    }
+    .nf-title {
+      font-family: var(--serif);
+      font-weight: 700;
+      font-feature-settings: "palt";
+      font-size: clamp(24px, 4vw, 34px);
+      line-height: 1.35;
+      margin-bottom: 14px;
+    }
+    .nf-desc {
+      color: var(--muted);
+      font-size: 15px;
+      max-width: 52ch;
+      margin-bottom: 28px;
+    }
+    .nf-foot {
+      border-top: 1px solid var(--line);
+      padding-top: 18px;
+      font-family: var(--mono);
+      font-size: 12px;
+      color: var(--muted);
+    }
+  </style>
+</head>
+<body>
+  <div class="nf-shell">
+    <header>
+      <a href="/noisy-west-monsters/" class="nf-logo" aria-label="Noisy West Monsters トップページへ">
+        <img src="/noisy-west-monsters/assets/logos/nwm-primary-light.svg" alt="Noisy West Monsters" />
+      </a>
+    </header>
+
+    <main class="nf-main">
+      <div class="nf-code">404</div>
+      <h1 class="nf-title">お探しのページは見つかりませんでした。</h1>
+      <p class="nf-desc">
+        URLが変更されたか、もともと存在しない案内板だった可能性があります。バンドの最新情報はトップページからご覧いただけます。
+      </p>
+      <a href="/noisy-west-monsters/" class="btn-gold">トップページへ戻る</a>
+    </main>
+
+    <footer class="nf-foot">
+      NOISY WEST MONSTERS — AI-GENERATED FICTION PROJECT
+    </footer>
+  </div>
+</body>
+</html>
